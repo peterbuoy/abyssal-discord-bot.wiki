@@ -14,7 +14,7 @@ Peter guarantees that this droplet will be up for at least another year (the cre
 
 ## Supabase PostgreSQL
 Just works. Still testing if it's viable. Here's the "relational" model.
-![image of PostgreSQL relational model](https://photos.app.goo.gl/V67EUWBnmoX3bC5P7)
+![image of PostgreSQL relational model](https://photos.google.com/share/AF1QipMQeTu1IwLamvjOxsZjrah880BpoL6lQkqdOVV2DgrIlquvxdGAMT1mzjXaUkLKrQ/photo/AF1QipNzcSwQmUmmOqHAiAtfbfchH-k5z2ZPkqf35Ao_?key=R0QwMFVuWWlFR3BfMnhvUUZzR1BueTZIWlpNNVpR)
 
 # DEVOPS
 The bot is deployed by pulling from the main repo and then restarting the bot processes, which can be done on the droplet or via the PM2 web app. PM2 is used for monitoring the process and the droplet. 
