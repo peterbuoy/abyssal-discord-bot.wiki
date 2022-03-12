@@ -12,5 +12,9 @@ The droplet only allows key-based authentication. If you wish to connect to the 
 There are weekly backups that will occur between Thursday 12 PM to Friday 11 AM (PST).
 Peter guarantees that this droplet will be up for at least another year (the credit expires afterwards). After that he may migrate everything to Galaxygate since the price to performance is frankly unbeatable -- especially the high RAM servers :D!.
 
+## Supabase PostgreSQL
+Just works. Still testing if it's viable. Here's the "relational" model.
+![image of PostgreSQL relational model](https://photos.app.goo.gl/V67EUWBnmoX3bC5P7)
+
 # DEVOPS
 The bot is deployed by pulling from the main repo and then restarting the bot processes, which can be done on the droplet or via the PM2 web app. PM2 is used for monitoring the process and the droplet. 
