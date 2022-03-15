@@ -1,5 +1,7 @@
 Welcome to the abyssal-discord-bot wiki!
 
+# "I wish I used a spreadsheet as a database instead of SQL or NoSQL", said no one ever.
+
 # Contact
 My Discord handle is peterbuoy#9982.
 
