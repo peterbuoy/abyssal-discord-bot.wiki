@@ -15,7 +15,7 @@ There are weekly backups that will occur between Thursday 12 PM to Friday 11 AM 
 Peter guarantees that this droplet will be up for at least another year (the credit expires afterwards). After that he may migrate everything to Galaxygate since the price to performance is frankly unbeatable -- especially the high RAM servers :D!.
 
 ## Supabase PostgreSQL
-Just works. Still testing if it's viable. Here's the "relational" model.
+The value names (famName,charName etc) may formatted differently in the actual jsonb file.
 ![image of PostgreSQL relational model](https://i.imgur.com/qFIMspK.png)
 
 # DEVOPS
