@@ -19,4 +19,4 @@ Just works. Still testing if it's viable. Here's the "relational" model.
 ![image of PostgreSQL relational model](https://i.imgur.com/qFIMspK.png)
 
 # DEVOPS
-The bot is deployed by pulling from the main repo, running `npm run compile`, and then restarting the bot processes, which can be done on the droplet or via the PM2 web app. PM2 is used for monitoring the process and the droplet. PM2 actually runs `/dist/index.js`
+The bot is deployed by pulling from the main repo, running `npm run compile`, and then restarting the bot processes, which can be done on the droplet or via the PM2 web app. PM2 is used for monitoring the process and the droplet. PM2 actually runs `dist/index.js`
