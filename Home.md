@@ -20,3 +20,6 @@ The value names (famName,charName etc) may be formatted differently in the actua
 
 # DEVOPS
 The bot is deployed by pulling from the main repo, running `npm run compile`, and then restarting the bot processes, which can be done on the droplet or via the PM2 web app. PM2 is used for monitoring the process and the droplet. PM2 actually runs `dist/index.js`
+
+# Testing
+There is a test environment that is operationally the same as the live server. It has its own database, google sheet, and Discord server. Anything that needs to be done in the live Discord server can be done in the test environment. Contact Peter for details.
