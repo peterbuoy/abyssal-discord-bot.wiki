@@ -23,3 +23,5 @@ The bot is deployed by pulling from the main repo, running `npm run compile`, an
 
 # Testing
 There is a test environment that is operationally the same as the live server. It has its own database, google sheet, and Discord server. Anything that needs to be done in the live Discord server can be done in the test environment. Contact Peter for details.
+
+Testing is mainly iterative and all functionality and commands are tested during and after creation. Discord is difficult to test: creating mocks and unit tests are probably not an efficient use of time due to the limited scope of the project.
