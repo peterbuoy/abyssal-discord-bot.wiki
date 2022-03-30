@@ -14,6 +14,8 @@ The droplet only allows key-based authentication. If you wish to connect to the 
 There are weekly backups that will occur between Thursday 12 PM to Friday 11 AM (PST).
 Peter guarantees that this droplet will be up for at least another year (the credit expires afterwards). After that he may migrate everything to Galaxygate since the price to performance is frankly unbeatable -- especially the high RAM servers :D!.
 
+**The server time is UTC** because it's consistent and you can always use a library to convert to the necessary timezone. e.g. day.s with the Timezone plugin.
+
 ## Supabase PostgreSQL
 The value names (famName,charName etc) may be formatted differently in the actual jsonb file.
 ![image of PostgreSQL relational model](https://i.imgur.com/DymaJoa.png)
