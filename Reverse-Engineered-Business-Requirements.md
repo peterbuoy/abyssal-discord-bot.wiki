@@ -1,6 +1,9 @@
 Format later, infodump now
 
-A join command should allow a guild applicant to start the joining process. It should verify their display name is in valid format. e.g. (BDO family name, <Validfamilyname>).
+A join command should allow a guild applicant to start the joining process. It should verify their display name is a valid BDO family name. 
+e.g `<Validfamilyname>`
+
+Name enforcement should detect name changes of guild members and alert staff of these changes. Changes should be marked as valid or invalid. Valid name changes should change the name in the google spreadsheet.
 
 A vacation command will allow a guild member to provide a message regarding the duration and reason for the leave of absence. It should be automatically be placed in the guild member's row in a column called Vacation.
 
