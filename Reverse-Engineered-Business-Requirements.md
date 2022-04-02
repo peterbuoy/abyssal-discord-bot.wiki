@@ -5,7 +5,7 @@ e.g `<Validfamilyname>`
 
 Name enforcement should detect name changes of guild members and alert staff of these changes. Changes should be marked as valid or invalid. Valid name changes should change the name in the google spreadsheet.
 
-A vacation command will allow a guild member to provide a message regarding the duration and reason for the leave of absence. It should be automatically be placed in the guild member's row in a column called Vacation.
+A vacation command will allow a guild member to provide a message regarding the duration and reason for the leave of absence. It should be automatically be placed in the guild member's row in a column called Vacation in the google spreadsheet.
 
 A help command should provide a description, syntax tips, and maybe an example. The help command should only show commands that the calling user can use.
 
