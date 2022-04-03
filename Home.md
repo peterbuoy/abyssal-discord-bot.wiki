@@ -22,6 +22,6 @@ The value names (famName,charName etc) may be formatted differently in the actua
 The bot is deployed by pulling from the main repo, running `npm run compile`, and then restarting the bot processes, which can be done on the droplet or via the PM2 web app. PM2 is used for monitoring the process and the droplet. PM2 actually runs `dist/index.js`
 
 # Testing
-There is a test environment that is operationally the same as the live server. It has its own database, google sheet, Discord server, and Discord bot. Anything that needs to be done in the live Discord server can be done in the test environment. Contact Peter for details.
+There is a test environment that is operationally the same as the live server. It has its own database, google sheet, Discord server, and Discord bot. Anything that needs to be done in the live Discord server can be done in the test environment. Testing and production share the exact same code base. The only difference is that the `.env` files contain different secrets and `NODE_ENV` must be set to `test` or `prod` Contact Peter for details.
 
 Testing is mainly iterative and all functionality and commands are tested during and after creation. Discord is difficult to test: creating mocks and unit tests are probably not an efficient use of time due to the limited scope of the project.
