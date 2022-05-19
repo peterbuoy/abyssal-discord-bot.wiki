@@ -3,6 +3,8 @@ Welcome to the abyssal-discord-bot wiki!
 # Contact
 My Discord handle is peterbuoy#9982. I wrote just about everything and setup all the environments so if you have any questions about the bot I can answer them.
 
+**If you are not a part of Abyssal/Azurlane and you want to contact me, just make an [issue](https://github.com/peterbuoy/abyssal-discord-bot/issues) indicating that you sent me friend request.**
+
 # Infrastructure
 ## Google Spreadsheets
 Why? Spreadsheet operations are minimal in frequency and scope and the original bot was already using the spreadsheet. In this iteration, we will be using a service worker to read and edit the spreadsheet.
