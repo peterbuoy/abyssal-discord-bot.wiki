@@ -30,6 +30,6 @@ There is a dev environment that is operationally the same as the live server. It
 Development is iterative and all functionality and commands are tested during and after creation. Discord is difficult to test: creating mocks and unit tests are probably not an efficient use of time due to the limited scope of the project. 
 
 # Deployment
-The bot is deployed by pulling from the main repo, running `npm run compile`, and then restarting the bot processes, which can be done on the droplet using `pm2 restart Leviathan`, or via the PM2 web app. 
+The bot is deployed by pulling from the main repo, running `npm deploy:prod`, and then restarting the bot processes, which can be done on the droplet using `pm2 restart Leviathan`, or via the PM2 web app. 
 
 PM2 is used for monitoring the process and the droplet.  `pm2 restart Leviathan` actually runs `dist/index.js`
