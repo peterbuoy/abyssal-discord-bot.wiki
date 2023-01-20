@@ -6,11 +6,12 @@ You will need to install Git, Node, and NPM on your computer.
 - https://nodejs.dev/en/learn/how-to-install-nodejs/
 - https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
 
-Then, start up git and enter this command to get all the source files.
+Then, start up git and enter this command in your terminal to get all the source files.
 
 `git clone git@github.com:peterbuoy/abyssal-discord-bot.git`
 
 This will install all the dependencies
+
 `npm install`
 
 Populate your `.env` file with secrets and tokens. Refer to the Wiki page **Secrets and Tokens** for instructions.
