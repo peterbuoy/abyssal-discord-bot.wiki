@@ -35,7 +35,15 @@ Ideally, Peter can use GCP IAM to grant someone access with just their email add
   - Download the file as JSON
 - Open the file and grab the private key by copying everything inclusively between `-----END RSA PRIVATE KEY-----` and `-----BEGIN RSA PRIVATE KEY-----`
 - Update `GOOGLE_PRIVATE_KEY=` in `.env` 
-- Invite the bot to the spreadsheet
+
+
+# Finding Google Sheet ID and inviting service account to sheet
+Open up the spreadsheet and look at the URL. The **GoogleSheetID** after /d/ is the ID we want.
+
+`https://docs.google.com/spreadsheets/d/**GoogleSheetID**/edit#gid=123456789`
+
+- Update `GOOGLE_SHEET_ID=` in `.env`
+- Invite the service account to the spreadsheet
 
 # Postgres Login Info
 The template has all the default postgres values except the `hostname` and the `password`. The GM should have access to these. In the worst case you can just create a new, free postgresql database using ElephantSQL or Supabase
