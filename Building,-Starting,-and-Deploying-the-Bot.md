@@ -1,7 +1,7 @@
 # Setup
 Secrets and tokens will be stored in the `.env` file, which needs to be manually populated on the instance. A `.env` template is in the `src/` directory. The `config.ts` file contains constants such as user, role, channel, and client IDs. This file uses process.env.NODE_ENV (set to dev or prod) to determine whether to use the development or production configuration files. For example, if you wanted to use the development configuration you could do `NODE_ENV=dev npx ts-node-dev src/index.ts`.
 
-You will need to install Git, Node, and  on your computer. 
+You will need to install Git, Node, and NPM on your computer. 
 - https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 - https://nodejs.dev/en/learn/how-to-install-nodejs/
 - https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
