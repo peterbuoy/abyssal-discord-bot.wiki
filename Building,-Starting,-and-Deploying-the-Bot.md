@@ -14,7 +14,7 @@ This will install all the dependencies
 
 `npm install`
 
-Populate your `.env` file with secrets and tokens. Refer to the Wiki page **Secrets and Tokens** for instructions.
+Populate your `.env` file with secrets and tokens. Refer to [the Wiki page **Secrets and Tokens**](https://github.com/peterbuoy/abyssal-discord-bot/wiki/Secrets-and-Tokens) for instructions.
 
 # Starting the Bots
 ## Live Development: `npm run dev`
