@@ -8,6 +8,7 @@ The purpose of adding members to the team is to allow them to access secrets lik
 - In the right body there is the field `INVITE TEAM MEMBERS` where you can invite members.
 
 # Finding Bot Token
+
 Note: Discord only allows you to view the bot token for a brief amount of time after refreshing it.
 It is not possible to find the current bot token is via Discord without refreshing it.
 
@@ -17,22 +18,28 @@ It is not possible to find the current bot token is via Discord without refreshi
 - In the left sidebar select `Bot`
 - On the right click the blue `Reset Token` button
 - Keep the token in a safe place and don't put it in source control.
+- In `.env`, update `BOT_TOKEN=` 
 
-# Obtaining Private Key of Google Cloud Platform (GCP) Service Account
+
+# Obtaining Private Key and Email of Google Cloud Platform (GCP) Service Account                                                                      
 Ideally, Peter can use GCP IAM to grant someone access with just their email address. 
 **Steps to create private key for GCP Service Worker** 
 - Log into GCP
 - Select `abyssal-bot` on the top left dropdown 
 - In the left sidebar select `Service Worker`
+- Note that the service account hyperlink is the service account email.
+- Update `GOOGLE_SERVICE_ACCOUNT_EMAIL=` in `.env`  
 - Click the one and only service account hyperlink
 - Click the `KEYS` button at the top
 - Click the `ADD KEY` dropdown and select _Create new key_
   - Download the file as JSON
 - Open the file and grab the private key by copying everything inclusively between `-----END RSA PRIVATE KEY-----` and `-----BEGIN RSA PRIVATE KEY-----`
+- Update `GOOGLE_PRIVATE_KEY=` in `.env` 
 - Invite the bot to the spreadsheet
 
 # Postgres Login Info
 The template has all the default postgres values except the `hostname` and the `password`. The GM should have access to these. In the worst case you can just create a new, free postgresql database using ElephantSQL or Supabase
+- Update `PGHOST=` and `PGPASSWORD=` in `.env`
 
 **Need to put the DML somewhere!**
 Put it in the wiki or something? or like a folder called DML or something like that
